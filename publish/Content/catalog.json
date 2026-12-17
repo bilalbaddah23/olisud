@@ -1,0 +1,43 @@
+{
+  "brand": "Olisud",
+  "products": [
+    {
+      "title": "Thyme / Zaatar Original Mix (Bag) \u2013 Olisud",
+      "url": "https://madebynaturelb.com/shop/thyme-zaatar-original-mix-bag-olisud/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3124892512-scaled.jpg",
+      "price": "9.50",
+      "file": "thyme-zaatar-original-mix-bag-olisud.jpg"
+    },
+    {
+      "title": "Soap Olive Oil Grated (Bag) \u2013 Olisud",
+      "url": "https://madebynaturelb.com/shop/soap-olive-oil-grated-bag-olisud/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3124878973-scaled.jpg",
+      "price": "10.00",
+      "file": "soap-olive-oil-grated-bag-olisud.jpg"
+    },
+    {
+      "title": "Soap Olive Oil (Bag) \u2013 Olisud",
+      "url": "https://madebynaturelb.com/shop/soap-olive-oil-bag-olisud/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3124896026-scaled.jpg",
+      "price": "4.50",
+      "file": "soap-olive-oil-bag-olisud.jpg"
+    },
+    {
+      "title": "Soap Olive Oil (Bar) \u2013 Olisud",
+      "url": "https://madebynaturelb.com/shop/soap-olive-oil-bar-olisud/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3124884162-1-scaled.jpg",
+      "price": "4.00",
+      "file": "soap-olive-oil-bar-olisud.jpg"
+    },
+    {
+      "title": "Loofah Sponge (pcs) \u2013 Olisud",
+      "url": "https://madebynaturelb.com/shop/loofah-sponge-pcs-olisud/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3525392424-1-scaled.jpg",
+      "price": "1.50",
+      "file": "loofah-sponge-pcs-olisud.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-17",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=olisud"
+}
