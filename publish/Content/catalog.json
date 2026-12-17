@@ -1,43 +1,105 @@
 {
   "brand": "Olisud",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=olisud",
+  "category": "Olive oil soaps",
+  "tagline": "From the olive grove",
+  "intro": "Explore olive oil soap in bars and bags, alongside a selection of everyday essentials.",
+  "about": "Olisud makes olive oil soap in bars and grated bags, with zaatar and natural loofah sponges. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/thyme-zaatar-original-mix-bag-olisud.jpg",
+  "story": "/images/soap-olive-oil-grated-bag-olisud.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Thyme / Zaatar Original Mix (Bag) \u2013 Olisud",
-      "url": "https://madebynaturelb.com/shop/thyme-zaatar-original-mix-bag-olisud/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3124892512-scaled.jpg",
-      "price": "9.50",
-      "file": "thyme-zaatar-original-mix-bag-olisud.jpg"
+      "id": "thyme-zaatar-original-mix-bag",
+      "name": "Thyme / Zaatar Original Mix (Bag)",
+      "collection": "Zaatar",
+      "audience": "Discover",
+      "family": "",
+      "description": "Thyme / Zaatar Original Mix (Bag), from Olisud. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 9.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/thyme-zaatar-original-mix-bag-olisud.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/thyme-zaatar-original-mix-bag-olisud/"
     },
     {
-      "title": "Soap Olive Oil Grated (Bag) \u2013 Olisud",
-      "url": "https://madebynaturelb.com/shop/soap-olive-oil-grated-bag-olisud/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3124878973-scaled.jpg",
-      "price": "10.00",
-      "file": "soap-olive-oil-grated-bag-olisud.jpg"
+      "id": "soap-olive-oil-grated-bag",
+      "name": "Soap Olive Oil Grated (Bag)",
+      "collection": "Olive oil soap",
+      "audience": "Discover",
+      "family": "",
+      "description": "Soap Olive Oil Grated (Bag), from Olisud. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 10.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/soap-olive-oil-grated-bag-olisud.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/soap-olive-oil-grated-bag-olisud/"
     },
     {
-      "title": "Soap Olive Oil (Bag) \u2013 Olisud",
-      "url": "https://madebynaturelb.com/shop/soap-olive-oil-bag-olisud/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3124896026-scaled.jpg",
-      "price": "4.50",
-      "file": "soap-olive-oil-bag-olisud.jpg"
+      "id": "soap-olive-oil-bag",
+      "name": "Soap Olive Oil (Bag)",
+      "collection": "Olive oil soap",
+      "audience": "Discover",
+      "family": "",
+      "description": "Soap Olive Oil (Bag), from Olisud. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/soap-olive-oil-bag-olisud.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/soap-olive-oil-bag-olisud/"
     },
     {
-      "title": "Soap Olive Oil (Bar) \u2013 Olisud",
-      "url": "https://madebynaturelb.com/shop/soap-olive-oil-bar-olisud/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3124884162-1-scaled.jpg",
-      "price": "4.00",
-      "file": "soap-olive-oil-bar-olisud.jpg"
+      "id": "soap-olive-oil-bar",
+      "name": "Soap Olive Oil (Bar)",
+      "collection": "Olive oil soap",
+      "audience": "Discover",
+      "family": "",
+      "description": "Soap Olive Oil (Bar), from Olisud. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/soap-olive-oil-bar-olisud.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/soap-olive-oil-bar-olisud/"
     },
     {
-      "title": "Loofah Sponge (pcs) \u2013 Olisud",
-      "url": "https://madebynaturelb.com/shop/loofah-sponge-pcs-olisud/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3525392424-1-scaled.jpg",
-      "price": "1.50",
-      "file": "loofah-sponge-pcs-olisud.jpg"
+      "id": "loofah-sponge-pcs",
+      "name": "Loofah Sponge (pcs)",
+      "collection": "Bath",
+      "audience": "Discover",
+      "family": "",
+      "description": "Loofah Sponge (pcs), from Olisud. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 1.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/loofah-sponge-pcs-olisud.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/loofah-sponge-pcs-olisud/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=olisud"
+  "services": [],
+  "branches": []
 }
